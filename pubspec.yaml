@@ -37,7 +37,7 @@ dependencies:
   flutter_riverpod: ^3.5.0
   image_picker: ^1.2.4
   intl: ^0.20.3
-  local_auth: ^3.0.2
+  local_auth: ^3.0.3
   material_ui: ^1.1.0
   meta: ^1.19.0
   path_provider: ^2.1.6
